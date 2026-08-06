@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm [@lelobhai2456](https://github.com/lelobhai2456)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=Telegram+Bot+Developer+🤖;Automation+%26+Backend+Expert+⚙️;Python+Enthusiast+🐍;50%2B+Bots+Built+%26+Shipped+🚀;Building+Smart%2C+Scalable+Systems+💡" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=DC143C&center=true&vCenter=true&width=650&lines=Telegram+Bot+Developer+🤖;Automation+%26+Backend+Expert+⚙️;Python+Enthusiast+🐍;50%2B+Bots+Built+%26+Shipped+🚀;Building+Smart%2C+Scalable+Systems+💡" alt="Typing SVG" />
 
 <br/>
 
